@@ -467,3 +467,14 @@ body {
 .table-wrapper {
   padding-top: 44px;
 }
+
+/* DevMate 제목 클릭 시 홈 화면 이동 */
+.home-logo {
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.home-logo:hover {
+  opacity: 0.75;
+}
