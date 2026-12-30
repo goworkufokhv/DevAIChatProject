@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <title>DevMate - AI 학습 질문 웹앱</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div>
+      <aside class="sidebar">
+        <h2>DevMate</h2>
+
+        <p>
+          <a href="#home" class="menu-link" data-page="home"> + 새 질문 </a>
+        </p>
+
+        <h3>학습 과목</h3>
+        <ul>
+          <li>
+            <a href="#web" class="menu-link" data-page="web">웹 프로그래밍</a>
+          </li>
+          <li><a href="#java" class="menu-link" data-page="java">Java</a></li>
+          <li>
+            <a href="#algorithm" class="menu-link" data-page="algorithm"
+              >알고리즘</a
+            >
+          </li>
+          <li>
+            <a href="#numerical" class="menu-link" data-page="numerical"
+              >수치해석</a
+            >
+          </li>
+          <li>
+            <a href="#graphics" class="menu-link" data-page="graphics"
+              >컴퓨터 그래픽스</a
+            >
+          </li>
+        </ul>
+
+        <div class="sidebar-history">
+          <h3>최근 대화</h3>
+          <ul id="chat-list">
+            <!-- JavaScript로 최근 대화 목록 생성 -->
+          </ul>
+        </div>
+      </aside>
+
+      <div class="content">
+        <!-- 첫 화면 -->
+        <section id="home" class="page active">
+          <h1>무엇을 학습할까요?</h1>
+          <p>개발 공부 중 궁금한 개념이나 코드를 DevMate에게 질문해 보세요.</p>
+
+          <form id="home-form" action="#" method="get">
+            <label for="home-question" class="sr-only">질문 내용</label><br />
+            <textarea
+              id="home-question"
+              name="question"
+              cols="50"
+              rows="5"
+              placeholder="DevMate에게 질문해 보세요."
+            ></textarea>
+            <br />
+            <input type="submit" value="질문 보내기" />
+            <input type="reset" value="다시 작성" />
+          </form>
+        </section>
+
+        <!-- 웹 프로그래밍 -->
+        <section id="web" class="page">
+          <h1>웹 프로그래밍 학습</h1>
+          <p>HTML, CSS, JavaScript와 관련해서 질문해 보세요.</p>
+
+          <!-- 이 과목에서 전송한 질문 기록 -->
+          <div class="question-history" id="web-history"></div>
+
+          <form
+            class="question-form"
+            data-subject="web"
+            action="#"
+            method="get"
+          >
+            <label for="web-question" class="sr-only">질문 내용</label><br />
+
+            <textarea
+              id="web-question"
+              name="question"
+              cols="50"
+              rows="5"
+              placeholder="웹 프로그래밍에 대해 질문해 보세요."
+            ></textarea>
+
+            <br />
+            <input type="submit" value="질문 보내기" />
+            <input type="reset" value="다시 작성" />
+          </form>
+        </section>
+
+        <!-- Java -->
+        <section id="java" class="page">
+          <h1>Java 학습</h1>
+          <p>Java 문법과 객체지향 개념을 질문해 보세요.</p>
+
+          <!-- 이 과목에서 전송한 질문 기록 -->
+          <div class="question-history" id="java-history"></div>
+
+          <form
+            class="question-form"
+            data-subject="java"
+            action="#"
+            method="get"
+          >
+            <label for="java-question" class="sr-only">질문 내용</label><br />
+
+            <textarea
+              id="java-question"
+              name="question"
+              cols="50"
+              rows="5"
+              placeholder="Java에 대해 질문해 보세요."
+            ></textarea>
+
+            <br />
+            <input type="submit" value="질문 보내기" />
+            <input type="reset" value="다시 작성" />
+          </form>
+        </section>
+
+        <!-- 알고리즘 -->
+        <section id="algorithm" class="page">
+          <h1>알고리즘 학습</h1>
+          <p>문제 풀이 과정과 시간복잡도를 점검해 보세요.</p>
+
+          <!-- 이 과목에서 전송한 질문 기록 -->
+          <div class="question-history" id="algorithm-history"></div>
+
+          <form
+            class="question-form"
+            data-subject="algorithm"
+            action="#"
+            method="get"
+          >
+            <label for="algorithm-question" class="sr-only">질문 내용</label
+            ><br />
+
+            <textarea
+              id="algorithm-question"
+              name="question"
+              cols="50"
+              rows="5"
+              placeholder="알고리즘에 대해 질문해 보세요."
+            ></textarea>
+
+            <br />
+            <input type="submit" value="질문 보내기" />
+            <input type="reset" value="다시 작성" />
+          </form>
+        </section>
+
+        <!-- 수치해석 -->
+        <section id="numerical" class="page">
+          <h1>수치해석 학습</h1>
+          <p>MATLAB 사용법과 수치 계산 과정을 질문해 보세요.</p>
+
+          <!-- 이 과목에서 전송한 질문 기록 -->
+          <div class="question-history" id="numerical-history"></div>
+
+          <form
+            class="question-form"
+            data-subject="numerical"
+            action="#"
+            method="get"
+          >
+            <label for="numerical-question" class="sr-only">질문 내용</label
+            ><br />
+
+            <textarea
+              id="numerical-question"
+              name="question"
+              cols="50"
+              rows="5"
+              placeholder="수치해석에 대해 질문해 보세요."
+            ></textarea>
+
+            <br />
+            <input type="submit" value="질문 보내기" />
+            <input type="reset" value="다시 작성" />
+          </form>
+        </section>
+
+        <!-- 컴퓨터 그래픽스 -->
+        <section id="graphics" class="page">
+          <h1>컴퓨터 그래픽스 학습</h1>
+          <p>그래픽스의 기본 개념과 렌더링 방식을 질문해 보세요.</p>
+
+          <!-- 이 과목에서 전송한 질문 기록 -->
+          <div class="question-history" id="graphics-history"></div>
+
+          <form
+            class="question-form"
+            data-subject="graphics"
+            action="#"
+            method="get"
+          >
+            <label for="graphics-question" class="sr-only">질문 내용</label
+            ><br />
+
+            <textarea
+              id="graphics-question"
+              name="question"
+              cols="50"
+              rows="5"
+              placeholder="컴퓨터 그래픽스에 대해 질문해 보세요."
+            ></textarea>
+
+            <br />
+            <input type="submit" value="질문 보내기" />
+            <input type="reset" value="다시 작성" />
+          </form>
+        </section>
+
+        <!-- 최근 대화 -->
+        <section id="history" class="page">
+          <h1 id="chat-title">최근 대화</h1>
+
+          <div id="chat-messages">
+            <p>대화를 선택해 주세요.</p>
+          </div>
+
+          <form id="history-form">
+            <label for="history-question" class="sr-only">질문 내용</label>
+            <textarea
+              id="history-question"
+              rows="4"
+              placeholder="추가 질문을 입력하세요."
+            ></textarea>
+
+            <input type="submit" value="질문 보내기" />
+          </form>
+        </section>
+      </div>
+    </div>
+    <!-- Markdown 문자열을 HTML로 변환하는 라이브러리 -->
+    <script src="https://cdn.jsdelivr.net/npm/marked@17.0.1/lib/marked.umd.js"></script>
+
+    <!-- HTML의 위험한 요소를 제거하는 라이브러리 -->
+    <script src="https://cdn.jsdelivr.net/npm/dompurify@3.3.0/dist/purify.min.js"></script>
+
+    <!-- DevMate JavaScript -->
+    <script src="select_menu.js"></script>
+  </body>
+</html>

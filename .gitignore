@@ -1,0 +1,29 @@
+
+# Node.js
+node_modules/
+
+# OpenAI API 키 및 환경 변수
+.env
+.env.*
+!.env.example
+
+# 로그
+*.log
+logs/
+
+# 운영체제 및 에디터 임시 파일
+.DS_Store
+Thumbs.db
+
+# 이전 백업 파일
+*backup*.js
+*Backup*.js
+
+# PDF 업로드 데이터 (9단계 이후)
+uploads/
+storage/
+data/uploads/
+
+# 개인 대화 기록 및 로컬 백업
+devmateChats*.json
+*Regression*Backup*.json
